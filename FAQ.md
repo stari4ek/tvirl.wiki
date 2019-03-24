@@ -7,6 +7,8 @@
 - [2. Download and installation](#2-download-and-installation)
   - [2.1. Q: How I can download TVirl?](#21-q-how-i-can-download-tvirl)
   - [2.2. Q: Can you provide APK to download?](#22-q-can-you-provide-apk-to-download)
+  - [2.3. Q: How I can download beta version?](#23-q-how-i-can-download-beta-version)
+  - [2.4: Q: How I can join alpha testing?](#24-q-how-i-can-join-alpha-testing)
 - [3. Devices and Compatibility](#3-devices-and-compatibility)
   - [3.1. Q: What devices work with TVirl?](#31-q-what-devices-work-with-tvirl)
   - [3.2. Q: Why I can not download TVirl from Play Store for my *Android TV Box*?](#32-q-why-i-can-not-download-tvirl-from-play-store-for-my-android-tv-box)
@@ -25,9 +27,15 @@
 - [7. Playlists and M3U tags](#7-playlists-and-m3u-tags)
   - [7.1 Q: What playlists are supported?](#71-q-what-playlists-are-supported)
   - [7.2 Q: Why channels titles have abra-cadabra?](#72-q-why-channels-titles-have-abra-cadabra)
-- [8. EPG formats and tags](#8-epg-formats-and-tags)
-- [9. Android TV features support](#9-android-tv-features-support)
-  - [9.1. Q: Does TVirl support parental control or content rating?](#91-q-does-tvirl-support-parental-control-or-content-rating)
+  - [8. Features](#8-features)
+  - [8.1 Does TVirl supports automatic playlist/EPG update?](#81-does-tvirl-supports-automatic-playlistepg-update)
+  - [8.2 Does TVirl supports channels grouping?](#82-does-tvirl-supports-channels-grouping)
+- [9. EPG formats and tags](#9-epg-formats-and-tags)
+- [10. Android TV features support](#10-android-tv-features-support)
+  - [10.1 Q: Does TVirl support parental control or content rating?](#101-q-does-tvirl-support-parental-control-or-content-rating)
+- [11. Issues](#11-issues)
+  - [11.1 Channel "X" I have in my playlist is missing](#111-channel-%22x%22-i-have-in-my-playlist-is-missing)
+  - [8.3 Why my channels aren't grouped to categories?](#83-why-my-channels-arent-grouped-to-categories)
 
 ### 1. General
 
@@ -53,6 +61,14 @@ Available via [ApkMirror](TODO).
 
 Please prefer installation from [Play Store](http://bit.ly/2Cspkc1). If Play Store says that your device is not supported - most probably your device is not "Android TV" and TVirl can not work without additional device preparations. Please read [Devices and Compatibility](#DevicesandCompatibility) section.
 
+#### 2.3. Q: How I can download beta version?
+
+You can join Beta testing program via [TVirl's page in Play Store](http://bit.ly/2OmXNxh)
+
+#### 2.4: Q: How I can join alpha testing?
+
+To join alpha testing - please send error report with logs attached (**mandatory**) from TVirl's settings. After getting confirmation that you are successfully added - you will start getting alpha builds from Play Store.
+
 ### 3. Devices and Compatibility
 
 #### 3.1. Q: What devices work with TVirl?
@@ -61,11 +77,11 @@ All [**Android TV**](https://www.android.com/tv/) devices are supported. Please 
 
 Most popular devices are:
 
-* Sony TVs with Android TV
-* NVidia Shield
-* Xiaomi MiBox, MiBox S (International version)
-* Philips TVs
-* ... check other devices on https://www.android.com/tv/
+- Sony TVs with Android TV
+- NVidia Shield
+- Xiaomi MiBox, MiBox S (International version)
+- Philips TVs
+- ... check other devices on https://www.android.com/tv/
 
 #### 3.2. Q: Why I can not download TVirl from Play Store for my *Android TV Box*?
 
@@ -80,8 +96,8 @@ But there are workarounds.
 
 Android TV provides additional applications and services which are missing from other Android variants:
 
-* Tv Input Framework
-* TV App (like [Live Channels](https://play.google.com/store/apps/details?id=com.google.android.tv) from Google)
+- Tv Input Framework
+- TV App (like [Live Channels](https://play.google.com/store/apps/details?id=com.google.android.tv) from Google)
 
 #### 3.5. Q: Any chances to get it working on my box/Fire TV?
 
@@ -104,7 +120,9 @@ Different OEMs provide different TV apps on their devices. For example *NVidia S
 
 #### 4.2 Q: Please change "element X" (EPG, Channel info top bar, ...) in the interface
 
-It's not possible. TVirl works inside system TV App and all interface is provided by this app. On top of that different systems have different UI:
+It's not possible.
+
+TVirl works inside system TV App and whole interface is provided by this app. On top of that different systems have different UI:
 
 - Sony:<br>
 ![Guide on Sony](img/guide_sony_epg.jpeg)<br>(courtesy of androidtv.news)
@@ -137,10 +155,9 @@ No, TVirl is not open sourced.
 
 #### 6.2. Q: How I can contribute to TVirl development?
 
-Please help me with translation to other languages:
-
-- TVirl application itself
-- FAQ
+- TVirl localization to (En/Ru provided out of the box)
+- FAQ translation
+- Sony-specific screenshots/gifs for this Faq
 
 ### 7. Playlists and M3U tags
 
@@ -154,17 +171,45 @@ Most probably your playlist uses non-UTF8 encoding. Please open it using editor 
 
 ![Save as UTF8 in Sublime Text](img/sublime_save_as.png)
 
-### 8. EPG formats and tags
+#### 8. Features
 
+#### 8.1 Does TVirl supports automatic playlist/EPG update?
+
+Yes. It's available with [Plus Subscription](#5-subscriptions)
+
+#### 8.2 Does TVirl supports channels grouping?
+
+Since TVirl [integrates to system TV App](#1-general) it has all limitations system ([TV Input Framework](https://source.android.com/devices/tv)) applies:
+
+- Grouping works per-program. So if there is no programs in EPG - grouping won't work
+- Android TV provides only **GENRES** grouping
+- Android TV allows **GENRES** only from [it's canonical list of genres](https://developer.android.com/reference/android/media/tv/TvContract.Programs.Genres#summary) (upper-cased!)
+
+### 9. EPG formats and tags
+
+<!-- TODO: -->
 ...
 
+### 10. Android TV features support
 
-
-### 9. Android TV features support
-
+<!-- TODO: -->
 ...
 
-#### 9.1. Q: Does TVirl support parental control or content rating?
+#### 10.1 Q: Does TVirl support parental control or content rating?
 
+<!-- TODO: -->
 ...
+
+### 11. Issues
+
+#### 11.1 Channel "X" I have in my playlist is missing
+
+Android TV disables automatically newly added channels except initial playlist installation. You have to enable them by your own from TV app (Live Channels) or system settings (Sony)
+
+<!-- TODO: animated gifs -->
+
+#### 8.3 Why my channels aren't grouped to categories?
+
+TVirl supports grouping in the way Android TV allows it to, but it's different from grouping implemented in standalone apps. [Read about Genres grouping.](#82-does-tvirl-supports-channels-grouping)
+
 <!-- /TOC -->
