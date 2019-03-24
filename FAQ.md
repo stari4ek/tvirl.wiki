@@ -35,7 +35,7 @@
   - [10.1 Q: Does TVirl support parental control or content rating?](#101-q-does-tvirl-support-parental-control-or-content-rating)
 - [11. Issues](#11-issues)
   - [11.1 Channel "X" I have in my playlist is missing](#111-channel-%22x%22-i-have-in-my-playlist-is-missing)
-  - [8.3 Why my channels aren't grouped to categories?](#83-why-my-channels-arent-grouped-to-categories)
+  - [11.2 Why my channels aren't grouped to categories?](#112-why-my-channels-arent-grouped-to-categories)
 
 ### 1. General
 
@@ -171,7 +171,7 @@ Most probably your playlist uses non-UTF8 encoding. Please open it using editor 
 
 ![Save as UTF8 in Sublime Text](img/sublime_save_as.png)
 
-#### 8. Features
+## 8. Features
 
 #### 8.1 Does TVirl supports automatic playlist/EPG update?
 
@@ -208,7 +208,7 @@ Android TV disables automatically newly added channels except initial playlist i
 
 <!-- TODO: animated gifs -->
 
-#### 8.3 Why my channels aren't grouped to categories?
+#### 11.2 Why my channels aren't grouped to categories?
 
 TVirl supports grouping in the way Android TV allows it to, but it's different from grouping implemented in standalone apps. [Read about Genres grouping.](#82-does-tvirl-supports-channels-grouping)
 
