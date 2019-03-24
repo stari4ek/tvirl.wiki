@@ -107,7 +107,7 @@ Different OEMs provide different TV apps on their devices. For example *NVidia S
 It's not possible. TVirl works inside system TV App and all interface is provided by this app. On top of that different systems have different UI:
 
 - Sony:<br>
-![Guide on Sony](img/guide_sony_epg.jpeg) (courtesy of androidtv.news)
+![Guide on Sony](img/guide_sony_epg.jpeg)<br>(courtesy of androidtv.news)
 - NVidia Shield with Live Channels from Google:<br>
 ![EPG using Live Channels](img/live_channels_epg.jpg)
 
