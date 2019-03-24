@@ -1,6 +1,7 @@
 <!-- markdownlint-disable MD001 -->
 <!-- markdownlint-disable MD026 -->
 <!-- markdownlint-disable MD033 -->
+
 - [1. General](#1-general)
   - [1.1. Q: What is TVirl?](#11-q-what-is-tvirl)
   - [1.2. Q: Which IPTV service is used by TVirl?](#12-q-which-iptv-service-is-used-by-tvirl)
@@ -27,7 +28,7 @@
 - [7. Playlists and M3U tags](#7-playlists-and-m3u-tags)
   - [7.1 Q: What playlists are supported?](#71-q-what-playlists-are-supported)
   - [7.2 Q: Why channels titles have abra-cadabra?](#72-q-why-channels-titles-have-abra-cadabra)
-  - [8. Features](#8-features)
+- [8. Features](#8-features)
   - [8.1 Does TVirl supports automatic playlist/EPG update?](#81-does-tvirl-supports-automatic-playlistepg-update)
   - [8.2 Does TVirl supports channels grouping?](#82-does-tvirl-supports-channels-grouping)
 - [9. EPG formats and tags](#9-epg-formats-and-tags)
@@ -204,7 +205,7 @@ Since TVirl [integrates to system TV App](#1-general) it has all limitations sys
 
 #### 11.1 Channel "X" I have in my playlist is missing
 
-Android TV disables automatically newly added channels except initial playlist installation. You have to enable them by your own from TV app (Live Channels) or system settings (Sony)
+Android TV automatically disables newly added channels except initial playlist installation. You have to enable them by your own from TV app (Live Channels) or system settings (Sony)
 
 <!-- TODO: animated gifs -->
 
