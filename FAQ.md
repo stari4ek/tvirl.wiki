@@ -58,7 +58,7 @@ You can download TVirl from [Play Store](http://bit.ly/2Cspkc1)
 
 #### 2.2. Q: Can you provide APK to download?
 
-Available via [ApkMirror](TODO).
+Available via [ApkMirror](http://bit.ly/2CFm2T0).
 
 Please prefer installation from [Play Store](http://bit.ly/2Cspkc1). If Play Store says that your device is not supported - most probably your device is not "Android TV" and TVirl can not work without additional device preparations. Please read [Devices and Compatibility](#DevicesandCompatibility) section.
 
