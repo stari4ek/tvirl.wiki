@@ -2,7 +2,6 @@
 <!-- markdownlint-disable MD026 -->
 <!-- markdownlint-disable MD033 -->
 
-
 - [1. General](#1-General)
   - [1.1. Q: What is TVirl?](#11-Q-What-is-TVirl)
   - [1.2. Q: Which IPTV service is used by TVirl?](#12-Q-Which-IPTV-service-is-used-by-TVirl)
@@ -21,9 +20,9 @@
 - [4. Initial setup](#4-Initial-setup)
 - [5. Interface](#5-Interface)
   - [5.1. Q: Why It looks different from your screenshots on my TV?](#51-Q-Why-It-looks-different-from-your-screenshots-on-my-TV)
-  - [5.2 Q: Please change "element X" (EPG, Channel info top bar, ...) in the interface](#52-Q-Please-change-%22element-X%22-EPG-Channel-info-top-bar--in-the-interface)
+  - [5.2 Q: Please change 'element X' (EPG, Channel info top bar, ...) in the interface](#52-Q-Please-change-element-X-EPG-Channel-info-top-bar--in-the-interface)
 - [6. Subscriptions](#6-Subscriptions)
-  - [6.1. Q: What's difference between "Plus" and "Supporter"?](#61-Q-Whats-difference-between-%22Plus%22-and-%22Supporter%22)
+  - [6.1. Q: What's difference between 'Plus' and 'Supporter'?](#61-Q-Whats-difference-between-Plus-and-Supporter)
   - [6.2. Q: What's included with subscriptions?](#62-Q-Whats-included-with-subscriptions)
 - [7. TVirl development](#7-TVirl-development)
   - [7.1. Q: Is TVrl open-sourced?](#71-Q-Is-TVrl-open-sourced)
@@ -138,7 +137,7 @@ If there is no pre-installed *TV App* on device or TVirl fails to open it - plea
 
 Different OEMs provide different TV apps on their devices. For example *NVidia Shield* and *Xiaomi MiBox* use standard TV app from google: [Live Channels](https://play.google.com/store/apps/details?id=com.google.android.tv). But Sony and Philips use their own implementation of TV App with own interface.
 
-#### 5.2 Q: Please change "element X" (EPG, Channel info top bar, ...) in the interface
+#### 5.2 Q: Please change 'element X' (EPG, Channel info top bar, ...) in the interface
 
 It's not possible.
 
@@ -151,7 +150,7 @@ TVirl works inside system TV App and whole interface is provided by this app. On
 
 ### 6. Subscriptions
 
-#### 6.1. Q: What's difference between "Plus" and "Supporter"?
+#### 6.1. Q: What's difference between 'Plus' and 'Supporter'?
 
 "*Plus*" is fully functional subscription which unlocks all additional features available in TVirl.
 
