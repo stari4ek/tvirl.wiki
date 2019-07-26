@@ -33,6 +33,7 @@
 - [10. EPG formats and tags](#10-epg-formats-and-tags)
 - [11. Android TV features support](#11-android-tv-features-support)
   - [11.1 Q: Does TVirl support parental control or content rating?](#111-q-does-tvirl-support-parental-control-or-content-rating)
+  - [11.2 Q: What is "Tunneled playback"?](#112-q-what-is-%22tunneled-playback%22)
 - [12. Issues](#12-issues)
   - [12.1 Channel 'X' I have in my playlist is missing](#121-channel-x-i-have-in-my-playlist-is-missing)
   - [12.2 Why my channels aren't grouped to categories?](#122-why-my-channels-arent-grouped-to-categories)
@@ -286,6 +287,17 @@ TVirl supports integration to HOME screen through system TV App like *Live Chann
 
 <!-- TODO: -->
 ...
+
+#### 11.2 Q: What is "Tunneled playback"?
+
+"Tunneled video playback" ([Documentation on https://source.android.com](https://source.android.com/devices/tv/multimedia-tunneling))
+is **optional** feature intended for Android TVs which can bring better
+audio/video synchronization (AV sync) and smoother playback on TVs which support
+it.
+
+TVirl supports it starting with [0.4.2.0](https://tvirl.app/changelog/en/0.4.2.0/)
+and it can be enabled in settings: *Settings > Playback > Expert > Decoders >
+"Tunneled playback"*
 
 ### 12. Issues
 
