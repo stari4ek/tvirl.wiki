@@ -270,10 +270,10 @@ This is how *genres* grouping looks in *Live Channels*:
 
 TVirl supports integration to HOME screen through system TV App like *Live Channels*:
 ![HOME integration through Live Channels](img/live_channels_home_integration.jpg)
+On Android TV with version prior 8.0 all recomendations go to single row.
 
 Requirements:
 
-- Android TV version **8.0** or higher
 - TVirl version **0.4.2.0** or higher
 - Playlist installed with option turned on
 
@@ -300,7 +300,7 @@ it.
 
 Devices which support tunneled playback (have proper system decoders) are:
 
- - Sony TV
+- Sony TV
 
 TVirl supports it starting with [0.4.2.0](https://tvirl.app/changelog/en/0.4.2.0/)
 and it can be enabled in settings: *Settings > Playback > Expert > Decoders >
