@@ -29,11 +29,11 @@
 - [9. Features](#9-features)
   - [9.1 Does TVirl support automatic playlist/EPG update?](#91-does-tvirl-support-automatic-playlistepg-update)
   - [9.2 Does TVirl support channels grouping?](#92-does-tvirl-support-channels-grouping)
-  - [9.3 Does TVirl support HOME screen integration?](#93-does-tvirl-support-home-screen-integration)
 - [10. EPG formats and tags](#10-epg-formats-and-tags)
 - [11. Android TV features support](#11-android-tv-features-support)
-  - [11.1 Q: Does TVirl support parental control or content rating?](#111-q-does-tvirl-support-parental-control-or-content-rating)
-  - [11.2 Q: What is "Tunneled playback"?](#112-q-what-is-%22tunneled-playback%22)
+  - [11.1 Does TVirl support HOME screen integration?](#111-does-tvirl-support-home-screen-integration)
+  - [11.2 Q: Does TVirl support parental control or content rating?](#112-q-does-tvirl-support-parental-control-or-content-rating)
+  - [11.3 Q: What is "Tunneled playback"?](#113-q-what-is-%22tunneled-playback%22)
 - [12. Issues](#12-issues)
   - [12.1 Channel 'X' I have in my playlist is missing](#121-channel-x-i-have-in-my-playlist-is-missing)
   - [12.2 Why my channels aren't grouped to categories?](#122-why-my-channels-arent-grouped-to-categories)
@@ -259,12 +259,25 @@ http://example.com/best3.m3u8
 This is how *genres* grouping looks in *Live Channels*:
 ![Programs grouping by Genre in Live Channels](img/live_channels_genres_grouping.jpg)
 
-#### 9.3 Does TVirl support HOME screen integration?
+### 10. EPG formats and tags
+
+<!-- TODO: -->
+...
+
+### 11. Android TV features support
+
+#### 11.1 Does TVirl support HOME screen integration?
 
 TVirl supports integration to HOME screen through system TV App like *Live Channels*:
 ![HOME integration through Live Channels](img/live_channels_home_integration.jpg)
 
-*Live Channels* applies next prerequisites to recommend **programs**:
+Requirements:
+
+- Android TV version **8.0** or higher
+- TVirl version **0.4.2.0** or higher
+- Playlist installed with option turned on
+
+*Live Channels* applies next prerequisites to recommend **programs** to HOME screen:
 
 - program has poster (it's own or channels one)
 - program passes parental control check
@@ -273,27 +286,21 @@ TVirl supports integration to HOME screen through system TV App like *Live Chann
 - programs you watch periodically or watch the most will get higher chance to be
   recommended
 
-### 10. EPG formats and tags
+#### 11.2 Q: Does TVirl support parental control or content rating?
 
 <!-- TODO: -->
 ...
 
-### 11. Android TV features support
-
-<!-- TODO: -->
-...
-
-#### 11.1 Q: Does TVirl support parental control or content rating?
-
-<!-- TODO: -->
-...
-
-#### 11.2 Q: What is "Tunneled playback"?
+#### 11.3 Q: What is "Tunneled playback"?
 
 "Tunneled video playback" ([Documentation on https://source.android.com](https://source.android.com/devices/tv/multimedia-tunneling))
 is **optional** feature intended for Android TVs which can bring better
 audio/video synchronization (AV sync) and smoother playback on TVs which support
 it.
+
+Devices which support tunneled playback (have proper system decoders) are:
+
+ - Sony TV
 
 TVirl supports it starting with [0.4.2.0](https://tvirl.app/changelog/en/0.4.2.0/)
 and it can be enabled in settings: *Settings > Playback > Expert > Decoders >
