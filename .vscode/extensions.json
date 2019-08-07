@@ -1,0 +1,13 @@
+{
+    "recommendations": [
+        "yzhang.markdown-all-in-one",
+        "bierner.markdown-checkbox",
+        "bierner.markdown-emoji",
+        "bierner.github-markdown-preview",
+        "bierner.markdown-preview-github-styles",
+
+        "davidanson.vscode-markdownlint",
+
+        "wayou.vscode-todo-highlight"
+    ]
+}
