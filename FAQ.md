@@ -33,7 +33,7 @@
 - [11. Android TV features support](#11-android-tv-features-support)
   - [11.1 Does TVirl support HOME screen integration?](#111-does-tvirl-support-home-screen-integration)
   - [11.2 Q: Does TVirl support parental control or content rating?](#112-q-does-tvirl-support-parental-control-or-content-rating)
-  - [11.3 Q: What is "Tunneled playback"?](#113-q-what-is-%22tunneled-playback%22)
+  - [11.3 Q: What is "Tunneled playback"?](#113-q-what-is-tunneled-playback)
 - [12. Issues](#12-issues)
   - [12.1 Channel 'X' I have in my playlist is missing](#121-channel-x-i-have-in-my-playlist-is-missing)
   - [12.2 Why my channels aren't grouped to categories?](#122-why-my-channels-arent-grouped-to-categories)
@@ -61,7 +61,7 @@ playlists in M3U format you own can be used with TVirl.
 
 #### 2.1 Q: TVirl's requirements
 
-- [Android TV device](#31-Q-What-devices-work-with-TVirl)
+- [Android TV device](#31-q-what-devices-work-with-tvirl)
 - [Live Channels](https://play.google.com/store/apps/details?id=com.google.android.tv)
   app installed or it's analogue from OEM (Sony/Philips).
   In most cases it's pre-installed but hidden from launcher before TVirl or other
@@ -79,7 +79,7 @@ Please prefer installation from [Play Store](http://bit.ly/2Cspkc1).
 If PlayStore says that your device is not supported - most probably your device
 is not "Android TV" and TVirl can not work without additional device
 preparations.
-Please read [Devices and Compatibility](#DevicesandCompatibility) section.
+Please read [Devices and Compatibility](#3-devices-and-compatibility) section.
 
 #### 2.4. Q: How I can download beta version?
 
@@ -147,7 +147,7 @@ Before initial playlist installation **system TV app** (*Live Channels* or it's
 replacement) should be opened at least once. TVirl will open it automatically.
 
 If there is no pre-installed *TV App* on device or TVirl fails to open it - please
-install it first ([TVirl's requirements](#21-Q-TVirls-requirements)).
+install it first ([TVirl's requirements](#21-q-tvirls-requirements)).
 
 <!-- TODO: video with Live Channels app opened first -->
 <!-- TODO: video with Live Channels app opened through TVirl -->
@@ -202,7 +202,7 @@ No, TVirl is not open sourced.
 
 #### 7.2. Q: How I can contribute to TVirl development?
 
-- TVirl localization to (En/Ru provided out of the box)
+- TVirl localization to (En/Ru provided out of the box). Public localization project is available at https://crowdin.com/project/tvirl.
 - FAQ translation
 - Sony-specific screenshots/gifs for this Faq
 
@@ -229,7 +229,7 @@ How to fix:
 
 #### 9.1 Does TVirl support automatic playlist/EPG update?
 
-Yes. It's available with [Plus Subscription](#5-subscriptions)
+Yes. It's available with [Plus Subscription](#6-subscriptions)
 
 #### 9.2 Does TVirl support channels grouping?
 
@@ -291,7 +291,8 @@ Requirements:
 <!-- TODO: -->
 ...
 
-#### 11.3 Q: What is "Tunneled playback"?
+
+#### 11.3 Q: What is Tunneled playback?
 
 "Tunneled video playback" ([Documentation on https://source.android.com](https://source.android.com/devices/tv/multimedia-tunneling))
 is **optional** feature intended for Android TVs which can bring better
@@ -319,6 +320,6 @@ You have to enable them by your own from TV app (Live Channels) or system settin
 #### 12.2 Why my channels aren't grouped to categories?
 
 TVirl supports grouping in the way Android TV allows it to, but it's different from
-grouping implemented in standalone apps. [Read about Genres grouping.](#92-Does-TVirl-supports-channels-grouping)
+grouping implemented in standalone apps. [Read about Genres grouping.](#92-does-tvirl-support-channels-grouping)
 
 <!-- /TOC -->

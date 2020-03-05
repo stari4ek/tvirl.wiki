@@ -5,6 +5,11 @@
 - [Play Store](https://play.google.com/store/apps/details?id=com.google.android.tv)
 - [APKMirror](https://www.apkmirror.com/apk/google-inc/live-channels-android-tv/)
 
+#### What's new in version 1.23.1:
+
+- Fix USB Tuner on Android 9 and above.
+
+
 #### What's new in version 1.21:
 
 - DVR library now lists all recordings not just the last 7 days
