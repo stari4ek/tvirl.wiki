@@ -23,6 +23,7 @@
 - [7. TVirl development](#7-tvirl-development)
   - [7.1. Q: Is TVrl open-sourced?](#71-q-is-tvrl-open-sourced)
   - [7.2. Q: How I can contribute to TVirl development?](#72-q-how-i-can-contribute-to-tvirl-development)
+  - [7.3 Q: Is TVirl translated to my language?](#73-q-is-tvirl-translated-to-my-language)
 - [8. Playlists and M3U tags](#8-playlists-and-m3u-tags)
   - [8.1 Q: What playlists are supported?](#81-q-what-playlists-are-supported)
   - [8.2 Q: Why channels titles have abra-cadabra?](#82-q-why-channels-titles-have-abra-cadabra)
@@ -33,7 +34,7 @@
 - [11. Android TV features support](#11-android-tv-features-support)
   - [11.1 Does TVirl support HOME screen integration?](#111-does-tvirl-support-home-screen-integration)
   - [11.2 Q: Does TVirl support parental control or content rating?](#112-q-does-tvirl-support-parental-control-or-content-rating)
-  - [11.3 Q: What is "Tunneled playback"?](#113-q-what-is-tunneled-playback)
+  - [11.3 Q: What is Tunneled playback?](#113-q-what-is-tunneled-playback)
 - [12. Issues](#12-issues)
   - [12.1 Channel 'X' I have in my playlist is missing](#121-channel-x-i-have-in-my-playlist-is-missing)
   - [12.2 Why my channels aren't grouped to categories?](#122-why-my-channels-arent-grouped-to-categories)
@@ -202,9 +203,25 @@ No, TVirl is not open sourced.
 
 #### 7.2. Q: How I can contribute to TVirl development?
 
-- TVirl localization to (En/Ru provided out of the box). Public localization project is available at https://crowdin.com/project/tvirl.
+- [TVirl localization](#73-q-is-tvirl-translated-to-my-language)
 - FAQ translation
-- Sony-specific screenshots/gifs for this Faq
+- Sony-specific screenshots/gifs for this FAQ
+
+#### 7.3 Q: Is TVirl translated to my language?
+
+TVirl is already translated to:
+
+- English
+- Russian
+- Ukrainian
+- Swedish
+- Spanish
+- Chinese
+- Polish
+- and partially for some other languages (Bulgarian, Dutch, French, ...)
+
+[Localization project](https://tvirl.app/translate) is public and anyone can
+contribute to it (registration is required).
 
 ### 8. Playlists and M3U tags
 
@@ -290,7 +307,6 @@ Requirements:
 
 <!-- TODO: -->
 ...
-
 
 #### 11.3 Q: What is Tunneled playback?
 
