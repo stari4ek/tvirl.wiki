@@ -9,7 +9,7 @@
   - [2.5: Q: How I can join alpha testing?](#25-q-how-i-can-join-alpha-testing)
 - [3. Devices and Compatibility](#3-devices-and-compatibility)
   - [3.1. Q: What devices work with TVirl?](#31-q-what-devices-work-with-tvirl)
-  - [3.2. Q: Why I can not download TVirl from Play Store for my *Android TV Box*?](#32-q-why-i-can-not-download-tvirl-from-play-store-for-my-android-tv-box)
+  - [3.2. Q: Why I cannot download TVirl from Play Store for my *Android TV Box*?](#32-q-why-i-cannot-download-tvirl-from-play-store-for-my-android-tv-box)
   - [3.3. Q: Can I use TVirl with Amazon Fire TV?](#33-q-can-i-use-tvirl-with-amazon-fire-tv)
   - [3.4. Q: Why TVirl can not work with other Android devices?](#34-q-why-tvirl-can-not-work-with-other-android-devices)
   - [3.5. Q: Any chances to get it working on my box/Fire TV?](#35-q-any-chances-to-get-it-working-on-my-boxfire-tv)
@@ -30,11 +30,13 @@
 - [9. Features](#9-features)
   - [9.1 Does TVirl support automatic playlist/EPG update?](#91-does-tvirl-support-automatic-playlistepg-update)
   - [9.2 Does TVirl support channels grouping?](#92-does-tvirl-support-channels-grouping)
-- [10. EPG formats and tags](#10-epg-formats-and-tags)
+  - [9.3 Does TVirl support catch-up?](#93-does-tvirl-support-catch-up)
+- [10. EPG formats](#10-epg-formats)
 - [11. Android TV features support](#11-android-tv-features-support)
   - [11.1 Does TVirl support HOME screen integration?](#111-does-tvirl-support-home-screen-integration)
-  - [11.2 Q: Does TVirl support parental control or content rating?](#112-q-does-tvirl-support-parental-control-or-content-rating)
-  - [11.3 Q: What is Tunneled playback?](#113-q-what-is-tunneled-playback)
+  - [11.2 Q: Does TVirl support catch-up?](#112-q-does-tvirl-support-catch-up)
+  - [11.3 Q: Does TVirl support parental control or content rating?](#113-q-does-tvirl-support-parental-control-or-content-rating)
+  - [11.4 Q: What is Tunneled playback?](#114-q-what-is-tunneled-playback)
 - [12. Issues](#12-issues)
   - [12.1 Channel 'X' I have in my playlist is missing](#121-channel-x-i-have-in-my-playlist-is-missing)
   - [12.2 Why my channels aren't grouped to categories?](#122-why-my-channels-arent-grouped-to-categories)
@@ -108,7 +110,7 @@ Most popular devices are:
 - Philips TVs
 - ... check other devices on <https://www.android.com/tv/>
 
-#### 3.2. Q: Why I can not download TVirl from Play Store for my *Android TV Box*?
+#### 3.2. Q: Why I cannot download TVirl from Play Store for my *Android TV Box*?
 
 Most probably your device does not use **Android TV** (special variant of Android)
 but mobile version of Android instead. There are a lot of "android tv boxes" which
@@ -276,10 +278,40 @@ http://example.com/best3.m3u8
 This is how *genres* grouping looks in *Live Channels*:
 ![Programs grouping by Genre in Live Channels](img/live_channels_genres_grouping.jpg)
 
-### 10. EPG formats and tags
+#### 9.3 Does TVirl support catch-up?
 
-<!-- TODO: -->
-...
+Starting from **0.5.0.0** TVirl supports catch-up types:
+
+- **default**
+- **append**
+- **shift**
+- **flussonic**
+
+TVirl implements next Android TV features to integrate catch-up to system *TV App*:
+
+- **Time-shift** support. Ability to pause/resume playback or seek to the start
+of a current or archived program.<br>
+![Time-shift controls in Live Channels](img/live_channels_time_shift_panel.png)
+- **Recording**. Ability to add current program (from the current moment)<br>
+![Record current program in Live Channels](img/live_channels_record_current.png)
+or future program to DVR.<br>
+![Recordable program in Live Channels](img/live_channels_program_recordable.png)
+And play it later.<br>
+![DVR in Live Channels](img/live_channels_dvr.png)
+Please note, that all "recorded" catch-up programs will be available while they are
+available via catch-up service (usually 1, 3 or 7 days).
+- Programs **archive**. All available archive programs for a currently playing channel
+can be automatically added to DVR.
+Please check *Settings > Catch-up > "Automatically add to DVR"* preferences.
+
+### 10. EPG formats
+
+TVirl supports:
+
+- **XmlTv** (plain or packed to *zip*, *gz*).
+  For example: *epg.xml, epg.xml.zip, epg.xml.gz*.
+- **JTV** (ndx+pdt files packed to zip)
+- **Logo archive** with images in *png*, *jpg* formats inside it.
 
 ### 11. Android TV features support
 
@@ -303,12 +335,16 @@ Requirements:
 - programs you watch periodically or watch the most will get higher chance to be
   recommended
 
-#### 11.2 Q: Does TVirl support parental control or content rating?
+#### 11.2 Q: Does TVirl support catch-up?
+
+[Yes, it does](#93-does-tvirl-support-catch-up)
+
+#### 11.3 Q: Does TVirl support parental control or content rating?
 
 <!-- TODO: -->
 ...
 
-#### 11.3 Q: What is Tunneled playback?
+#### 11.4 Q: What is Tunneled playback?
 
 "Tunneled video playback" ([Documentation on https://source.android.com](https://source.android.com/devices/tv/multimedia-tunneling))
 is **optional** feature intended for Android TVs which can bring better
