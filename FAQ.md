@@ -275,8 +275,8 @@ http://example.com/best2.m3u8
 http://example.com/best3.m3u8
 ```
 
-This is how *genres* grouping looks in *Live Channels*:
-![Programs grouping by Genre in Live Channels](img/live_channels_genres_grouping.jpg)
+This is how *genres* grouping works in *Live Channels*:<br>
+[![TVirl Genres Mapping](https://yt-embed.herokuapp.com/embed?v=Sa4w1zzN0b8)](https://www.youtube.com/watch?v=Sa4w1zzN0b8)
 
 #### 9.3 Does TVirl support catch-up?
 
@@ -303,6 +303,9 @@ available via catch-up service (usually 1, 3 or 7 days).
 - Programs **archive**. All available archive programs for a currently playing channel
 can be automatically added to DVR.
 Please check *Settings > Catch-up > "Automatically add to DVR"* preferences.
+
+Please check next video showcasing catch-up integration:<br>
+[![TVirl catch-up support](https://yt-embed.herokuapp.com/embed?v=6jeXYHvJ4-4)](https://www.youtube.com/watch?v=6jeXYHvJ4-4)
 
 ### 10. EPG formats
 
@@ -334,6 +337,8 @@ Requirements:
 - recommendations are re-evalutated each 10 minutes
 - programs you watch periodically or watch the most will get higher chance to be
   recommended
+
+[![TVirl integration to home screen via Live Channels](https://yt-embed.herokuapp.com/embed?v=QdRZkfMUZKE)](https://www.youtube.com/watch?v=QdRZkfMUZKE)
 
 #### 11.2 Q: Does TVirl support catch-up?
 
