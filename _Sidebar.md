@@ -6,4 +6,4 @@
 * [Changelog](https://github.com/stari4ek/tvirl/wiki/Changelog:-Live-Channels)
 
 ## Guides
-* [Guide: Philips Reset](https://github.com/stari4ek/tvirl/wiki/Guide:-Philips-reset)
+* [Philips Reset](https://github.com/stari4ek/tvirl/wiki/Guide:-Philips-reset)
