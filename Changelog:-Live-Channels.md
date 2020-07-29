@@ -1,5 +1,3 @@
-# Live Channels Changelog
-
 *Live Channels* can be downloaded from:
 
 - [Play Store](https://play.google.com/store/apps/details?id=com.google.android.tv)
