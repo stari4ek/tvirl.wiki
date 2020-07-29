@@ -1,5 +1,3 @@
-# TVirl. IPTV for Android TV
-
 This is public WIKI of [TVirl](http://bit.ly/2TRlHGn).
 
 ## Links
