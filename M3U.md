@@ -234,7 +234,7 @@ http://example.com/02
 TVirl reads information about channels grouping using different tags and attributes.
 But while TVirl understands all kinds of category/group names, system with its
 *TV App* and *TV Input Framework* accept
-[canonical program GENRES](https://github.com/stari4ek/tvirl/wiki/faq#92-does-tvirl-support-channels-grouping).
+[canonical program GENRES](https://github.com/stari4ek/tvirl/wiki/faq#q-does-tvirl-support-channels-grouping).
 TVirl allows to map channels groups/categories to *canonical genres* during
 playlist installation.
 
@@ -385,7 +385,7 @@ http://example.com/03|Referer=https://youtube.com
 
 ### Catch-up
 
-TVirl supports [different catch-up types](https://github.com/stari4ek/tvirl/wiki/faq#93-does-tvirl-support-catch-up).
+TVirl supports [different catch-up types](https://github.com/stari4ek/tvirl/wiki/faq#q-does-tvirl-support-catch-up).
 Next attributes are used:
 
 - `catchup`, `catchup-type` with possible values: `default|append|shift|flussonic|fs`.
