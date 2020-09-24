@@ -236,8 +236,8 @@ contribute to it (registration is required).
 #### Q: What playlists are supported?
 
 TVirl supports playlists in [M3U format](https://en.wikipedia.org/wiki/M3U).
-Please check [M3U-dedicated wiki](M3U.md) about tags and attributes supported
-by TVirl.
+Please check [M3U-dedicated wiki](https://github.com/stari4ek/tvirl/wiki/M3U)
+about tags and attributes supported by TVirl.
 
 #### Q: Why channels titles have abra-cadabra?
 
