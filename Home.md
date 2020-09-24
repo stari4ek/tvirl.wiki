@@ -1,5 +1,6 @@
 ## TVirl
 * [FAQ](https://github.com/stari4ek/tvirl/wiki/FAQ)
+* [M3U Playlists Format](https://github.com/stari4ek/tvirl/wiki/M3U)
 * [Changelog](https://tvirl.app/changelog/)
 
 ## Live Channels
