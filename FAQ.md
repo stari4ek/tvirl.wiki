@@ -34,7 +34,6 @@
 - [EPG formats](#epg-formats)
 - [Android TV features support](#android-tv-features-support)
   - [Q: Does TVirl support HOME screen integration?](#q-does-tvirl-support-home-screen-integration)
-  - [Q: Does TVirl support catch-up?](#q-does-tvirl-support-catch-up-1)
   - [Q: Does TVirl support parental control or content rating?](#q-does-tvirl-support-parental-control-or-content-rating)
   - [Q: What is Tunneled playback?](#q-what-is-tunneled-playback)
 - [Issues](#issues)
@@ -284,7 +283,7 @@ http://example.com/best3.m3u8
 ```
 
 This is how *genres* grouping works in *Live Channels*:<br>
-[![TVirl Genres Mapping](https://yt-embed.herokuapp.com/embed?v=Sa4w1zzN0b8)](https://www.youtube.com/watch?v=Sa4w1zzN0b8)
+[![TVirl Genres Mapping](img/yt/genres.png)](https://www.youtube.com/watch?v=Sa4w1zzN0b8)
 
 #### Q: Does TVirl support catch-up?
 
@@ -313,7 +312,7 @@ can be automatically added to DVR.
 Please check *Settings > Catch-up > "Automatically add to DVR"* preferences.
 
 Please check next video showcasing catch-up integration:<br>
-[![TVirl catch-up support](https://yt-embed.herokuapp.com/embed?v=6jeXYHvJ4-4)](https://www.youtube.com/watch?v=6jeXYHvJ4-4)
+[![TVirl catch-up support](img/yt/catchup.png)](https://www.youtube.com/watch?v=6jeXYHvJ4-4)
 
 ### EPG formats
 
@@ -346,11 +345,7 @@ Requirements:
 - programs you watch periodically or watch the most will get higher chance to be
   recommended
 
-[![TVirl integration to home screen via Live Channels](https://yt-embed.herokuapp.com/embed?v=QdRZkfMUZKE)](https://www.youtube.com/watch?v=QdRZkfMUZKE)
-
-#### Q: Does TVirl support catch-up?
-
-[Yes, it does](#q-does-tvirl-support-catch-up)
+[![TVirl integration to home screen via Live Channels](img/yt/home.png)](https://www.youtube.com/watch?v=QdRZkfMUZKE)
 
 #### Q: Does TVirl support parental control or content rating?
 
