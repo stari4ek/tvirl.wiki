@@ -30,6 +30,7 @@
 - [Features](#features)
   - [Q: Does TVirl support automatic playlist/EPG update?](#q-does-tvirl-support-automatic-playlistepg-update)
   - [Q: Does TVirl support channels grouping?](#q-does-tvirl-support-channels-grouping)
+  - [Q: Does TVirl support custom HTTP headers?](#q-does-tvirl-support-custom-http-headers)
   - [Q: Does TVirl support catch-up?](#q-does-tvirl-support-catch-up)
 - [EPG formats](#epg-formats)
 - [Android TV features support](#android-tv-features-support)
@@ -284,6 +285,14 @@ http://example.com/best3.m3u8
 
 This is how *genres* grouping works in *Live Channels*:<br>
 [![TVirl Genres Mapping](img/yt/genres.png)](https://www.youtube.com/watch?v=Sa4w1zzN0b8)
+
+#### Q: Does TVirl support custom HTTP headers?
+
+You can specify custom `User-Agent` for all streams in TVirl Network settings.
+
+TVirl supports different syntaxes to specify custom HTTP headers for all channels
+in a playlist or for each channel individually. Please check it in
+[M3U-dedicated wiki](https://github.com/stari4ek/tvirl/wiki/M3U#custom-http-headers).
 
 #### Q: Does TVirl support catch-up?
 
