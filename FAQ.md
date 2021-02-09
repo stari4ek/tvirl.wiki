@@ -183,8 +183,8 @@ On top of that different systems have different UI:
 "*Plus*" is fully functional subscription which unlocks all additional features
 available in TVirl.
 
-"*Subscriber*" is purely a voluntary contribution if you have enjoyed my work and
-want to support TVirl's further development. As my Thank You you will get
+"*Supporter*" is purely a voluntary contribution if you have enjoyed my work and
+want to support TVirl's further development. As my *"Thank You"* you will get
 ***early preview*** access to all new features while they are in development.
 
 #### Q: What's included with subscriptions?
