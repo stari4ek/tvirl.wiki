@@ -27,6 +27,7 @@
 - [DRM](#drm)
 - [Other attributes](#other-attributes)
   - [Attribute: tvg-shift](#attribute-tvg-shift)
+  - [Attribute: tvg-lang, tvg-language](#attribute-tvg-lang-tvg-language)
 
 ### General
 
@@ -477,3 +478,21 @@ But there are reasons when additional time correction make sense:
 - Channel's live stream is re-stream from original one with some delay applied.
 
 ---
+
+#### Attribute: tvg-lang, tvg-language
+
+If EPG resource provides programs information (title, description) in multiple
+languages TVirl will prefer language which matches to the system settings.
+It's possible to force specific language on per-channel basis.
+
+- `tvg-lang="<language_code>"`, where `language_code` is ISO-639-1 (2 letters) or
+  ISO-639-3 (3 letters). For example: `ru`, `eng`, `es`
+- `tvg-language="<Language_Name>"`, where `language_name` conforms to language names
+  from ISO-639-3. Multiple language names are supported: `English;Chinese`
+
+```text
+#EXTINF:-1 tvg-lang="es", Ch1
+http://example.com/01
+
+#EXTINF:-1 tvg-language="Russian;English", Ch2
+http://example.com/02
