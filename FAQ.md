@@ -338,6 +338,7 @@ TVirl supports:
 
 TVirl adds recently watched channels to HOME screen:
 ![Recent channels on HOME screen](img/g/nvidia_home.gif)
+
 On Android TV with version prior 8.0 all recomendations go to single row.
 
 Requirements:
