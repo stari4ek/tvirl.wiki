@@ -172,9 +172,9 @@ TVirl works inside system TV App and whole interface is provided by this app.
 On top of that different systems have different UI:
 
 - Sony:<br>
-![Guide on Sony](img/guide_sony_epg.jpg)<br>(courtesy of androidtv.news)
+![Guide on Sony](img/g/sony_epg.gif)
 - NVidia Shield with Live Channels from Google:<br>
-![EPG using Live Channels](img/live_channels_epg.jpg)
+![EPG using Live Channels](img/g/nvidia_epg.gif)
 
 ### Subscriptions
 
@@ -336,25 +336,13 @@ TVirl supports:
 
 #### Q: Does TVirl support HOME screen integration?
 
-TVirl supports integration to HOME screen through system TV App like *Live Channels*:
-![HOME integration through Live Channels](img/live_channels_home_integration.jpg)
+TVirl adds recently watched channels to HOME screen:
+![Recent channels on HOME screen](img/g/nvidia_home.gif)
 On Android TV with version prior 8.0 all recomendations go to single row.
 
 Requirements:
 
-- TVirl version **0.4.2.0** or higher
-- Playlist installed with option turned on
-
-*Live Channels* applies next prerequisites to recommend **programs** to HOME screen:
-
-- program has poster (it's own or channels one)
-- program passes parental control check
-- program has at least 10 minutes left and this is more than 10% of it's duration
-- recommendations are re-evalutated each 10 minutes
-- programs you watch periodically or watch the most will get higher chance to be
-  recommended
-
-[![TVirl integration to home screen via Live Channels](img/yt/home.png)](https://www.youtube.com/watch?v=QdRZkfMUZKE)
+- TVirl version **0.5.3.0** or higher
 
 #### Q: Does TVirl support parental control or content rating?
 
