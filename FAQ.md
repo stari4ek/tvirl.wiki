@@ -11,22 +11,22 @@
   - [Q: What devices work with TVirl?](#q-what-devices-work-with-tvirl)
   - [Q: Why I cannot download TVirl from Play Store for my *Android TV Box*?](#q-why-i-cannot-download-tvirl-from-play-store-for-my-android-tv-box)
   - [Q: Can I use TVirl with Amazon Fire TV?](#q-can-i-use-tvirl-with-amazon-fire-tv)
-  - [Q: Why TVirl can not work with other Android devices?](#q-why-tvirl-can-not-work-with-other-android-devices)
+  - [Q: Why TVirl can't work with other Android devices?](#q-why-tvirl-cant-work-with-other-android-devices)
   - [Q: Any chances to get it working on my box/Fire TV?](#q-any-chances-to-get-it-working-on-my-boxfire-tv)
 - [Initial setup](#initial-setup)
 - [Interface](#interface)
-  - [Q: Why It looks different from your screenshots on my TV?](#q-why-it-looks-different-from-your-screenshots-on-my-tv)
+  - [Q: Why does it look different on screenshots compared to my TV?](#q-why-does-it-look-different-on-screenshots-compared-to-my-tv)
   - [Q: Please change 'element X' (EPG, Channel info top bar, ...) in the interface](#q-please-change-element-x-epg-channel-info-top-bar--in-the-interface)
 - [Subscriptions](#subscriptions)
-  - [Q: What's difference between 'Plus' and 'Supporter'?](#q-whats-difference-between-plus-and-supporter)
+  - [Q: What's the difference between 'Plus' and 'Supporter'?](#q-whats-the-difference-between-plus-and-supporter)
   - [Q: What's included with subscriptions?](#q-whats-included-with-subscriptions)
 - [TVirl development](#tvirl-development)
   - [Q: Is TVrl open-sourced?](#q-is-tvrl-open-sourced)
   - [Q: How I can contribute to TVirl development?](#q-how-i-can-contribute-to-tvirl-development)
   - [Q: Is TVirl translated to my language?](#q-is-tvirl-translated-to-my-language)
 - [Playlists and M3U tags](#playlists-and-m3u-tags)
-  - [Q: What playlists are supported?](#q-what-playlists-are-supported)
-  - [Q: Why channels titles have abra-cadabra?](#q-why-channels-titles-have-abra-cadabra)
+  - [Q: Which playlists are supported?](#q-which-playlists-are-supported)
+  - [Q: Why do channel titles have abra-cadabra?](#q-why-do-channel-titles-have-abra-cadabra)
 - [Features](#features)
   - [Q: Does TVirl support automatic playlist/EPG update?](#q-does-tvirl-support-automatic-playlistepg-update)
   - [Q: Does TVirl support channels grouping?](#q-does-tvirl-support-channels-grouping)
@@ -39,7 +39,7 @@
   - [Q: What is Tunneled playback?](#q-what-is-tunneled-playback)
 - [Issues](#issues)
   - [Q: Channel 'X' I have in my playlist is missing](#q-channel-x-i-have-in-my-playlist-is-missing)
-  - [Q: Why my channels aren't grouped to categories?](#q-why-my-channels-arent-grouped-to-categories)
+  - [Q: Why aren't my channels aren't grouped into categories?](#q-why-arent-my-channels-arent-grouped-into-categories)
 
 ### General
 
@@ -98,9 +98,9 @@ you will start getting alpha builds from Play Store.
 
 #### Q: What devices work with TVirl?
 
-All [**Android TV**](https://www.android.com/tv/) devices are supported. Please note,
-that **Android TV** is special variant of Android and it is different from mobile version
-of Android.
+All [**Android TV**](https://www.android.com/tv/) devices are supported.
+Please note, that **Android TV** is special variant of Android and it is different
+from mobile version of Android.
 
 Most popular devices are:
 
@@ -162,7 +162,10 @@ install it first ([TVirl's requirements](#tvirls-requirements)).
 #### Q: Why does it look different on screenshots compared to my TV?
 
 Different OEMs provide different TV apps on their devices. For example *NVidia Shield*
-and *Xiaomi MiBox* use standard TV app from Google: ([Live Channels](https://play.google.com/store/apps/details?id=com.google.android.tv)), while Sony and Philips provide their own implementation of TV App with their own interface.
+and *Xiaomi MiBox* use standard TV app from Google
+([Live Channels](https://play.google.com/store/apps/details?id=com.google.android.tv)),
+while Sony and Philips provide their own implementation of TV App with
+their own interface.
 
 #### Q: Please change 'element X' (EPG, Channel info top bar, ...) in the interface
 
@@ -250,9 +253,9 @@ How to fix?
 - Select proper encoding from playlist settings during playlist installation:<br>
 ![Select encoding for M3U playlist](img/playlist_encoding.png)
 - (OR) Convert your playlist file to use UTF-8.
-  Edit the playlist using editor like [Notepad++](https://notepad-plus-plus.org/) or
-  [Sublime Text](https://www.sublimetext.com/), save your playlist with UTF-8 encoding
-  and install playlist once again.<br>
+  Edit the playlist using editor like [Notepad++](https://notepad-plus-plus.org/)
+  or [Sublime Text](https://www.sublimetext.com/),
+  save your playlist with UTF-8 encoding and install playlist once again.<br>
 ![Save as UTF8 in Sublime Text](img/sublime_save_as.png)
 
 ### Features
@@ -271,7 +274,8 @@ Since TVirl [is integrated to system TV App](#general) it has all limitations sy
 - Android TV provides only **GENRES** grouping
 - Android TV allows **GENRES** only from [it's canonical list of genres](https://developer.android.com/reference/android/media/tv/TvContract.Programs.Genres#summary)
   (upper-cased!)
-- Only some TV Apps support grouping. *Live Channels* does it, but *Sony’s TV App* does not.
+- Only some TV Apps support grouping. *Live Channels* does it,
+  but *Sony’s TV App* does not.
 
 Supported M3U tags:
 
@@ -347,7 +351,7 @@ On Android TV with version prior 8.0 all recommendations go to single row.
 
 #### Q: Does TVirl support parental control or content rating?
 
-TVirl supports PIN code for channels. You can add it to any channel. 
+TVirl supports PIN code for channels. You can add it to any channel.
 Please choose *Settings TV* > *Parents Control*.
 
 ...
