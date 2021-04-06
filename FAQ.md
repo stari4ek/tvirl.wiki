@@ -104,9 +104,10 @@ of Android.
 
 Most popular devices are:
 
-- Sony TVs with Android TV;
 - NVidia Shield;
 - Xiaomi MiBox, MiBox S (International version), MiTV Stick;
+- Chromecast with Google TV
+- Sony TVs with Android TV;
 - Philips TVs;
 - ... check other devices on <https://www.android.com/tv/>
 
@@ -271,7 +272,6 @@ Since TVirl [is integrated to system TV App](#general) it has all limitations sy
 - Android TV allows **GENRES** only from [it's canonical list of genres](https://developer.android.com/reference/android/media/tv/TvContract.Programs.Genres#summary)
   (upper-cased!)
 - Only some TV Apps support grouping. *Live Channels* does it, but *Sony’s TV App* does not.
-Please note, that all "recorded" catch-up programs are not locally stored, but available from IPTV service during limited timed (usually 1, 3 or 7 days).
 
 Supported M3U tags:
 
@@ -318,8 +318,8 @@ or future program to DVR.<br>
 ![Recordable program in Live Channels](img/live_channels_program_recordable.png)
 And play it later.<br>
 ![DVR in Live Channels](img/live_channels_dvr.png)
-Please note, that all "recorded" catch-up programs will be available while they are
-available via catch-up service (usually 1, 3 or 7 days).
+Please note, that all "recorded" catch-up programs are not locally stored,
+but available from IPTV service during limited timed (usually 1, 3 or 7 days).
 - Program;s **archive**. All available archive programs for a currently playing channel
 can be automatically added to DVR.
 Please check *Settings > Catch-up > "Automatically add to DVR"* preferences.
@@ -340,10 +340,10 @@ TVirl supports:
 
 #### Q: Does TVirl support HOME screen integration?
 
-TVirl adds recently watched channels to HOME screen. TVirl supports own HOME screen integration starting version 0.5.3.0.<br>
+TVirl adds recently watched channels to HOME screen starting from version 0.5.3.0.<br>
 ![HOME integration on NVidia Shield](img/g/nvidia_home.gif)
 
-On Android TV with version prior 8.0 all recomendations go to single row.
+On Android TV with version prior 8.0 all recommendations go to single row.
 
 #### Q: Does TVirl support parental control or content rating?
 
