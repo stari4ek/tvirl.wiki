@@ -52,7 +52,7 @@ TVirl is not standalone application and it works inside system's TV App like
 [Live Channels](https://play.google.com/store/apps/details?id=com.google.android.tv)
 from Google.
 
-If your device does not have it (or replacement in case of Sony/Philips/?)
+If your device does not have it (or replacement in case of Sony/Philips/TCL/MiTV)
 pre-installed, please install it from [Play Store](https://play.google.com/store/apps/details?id=com.google.android.tv).
 
 #### Q: Which IPTV service is used by TVirl?
@@ -64,10 +64,10 @@ playlists in M3U format you own can be used with TVirl.
 
 #### TVirl's requirements
 
-- [Android TV device](#q-what-devices-work-with-tvirl)
+- [Android TV device](#q-what-devices-work-with-tvirl).
 - [Live Channels](https://play.google.com/store/apps/details?id=com.google.android.tv)
   app installed or it's analogue from OEM (Sony/Philips).
-  In most cases it's pre-installed but hidden from launcher before TVirl or other
+  In most cases it's pre-installed but hidden from the launcher before TVirl or other
   "TV input service" is installed.
 
 #### Q: How I can download TVirl?
@@ -79,14 +79,14 @@ You can download TVirl from [Play Store](http://bit.ly/2Cspkc1)
 Available via [ApkMirror](http://bit.ly/2CFm2T0).
 
 Please prefer installation from [Play Store](http://bit.ly/2Cspkc1).
-If PlayStore says that your device is not supported - most probably your device
-is not "Android TV" and TVirl can not work without additional device
+If PlayStore says that your device is not supported – most probably your device
+is not "Android TV" and TVirl cannot work without additional device
 preparations.
 Please read [Devices and Compatibility](#devices-and-compatibility) section.
 
 #### Q: How I can download beta version?
 
-You can join Beta testing program via [TVirl's page in Play Store](http://bit.ly/2OmXNxh)
+You can join Beta testing program via [TVirl's testing page in Play Store](http://bit.ly/2OmXNxh)
 
 #### Q: How I can join alpha testing?
 
@@ -99,15 +99,15 @@ you will start getting alpha builds from Play Store.
 #### Q: What devices work with TVirl?
 
 All [**Android TV**](https://www.android.com/tv/) devices are supported. Please note,
-that **Android TV** is special variant of Android and it different from mobile version
+that **Android TV** is special variant of Android and it is different from mobile version
 of Android.
 
 Most popular devices are:
 
-- Sony TVs with Android TV
-- NVidia Shield
-- Xiaomi MiBox, MiBox S (International version)
-- Philips TVs
+- Sony TVs with Android TV;
+- NVidia Shield;
+- Xiaomi MiBox, MiBox S (International version), MiTV Stick;
+- Philips TVs;
 - ... check other devices on <https://www.android.com/tv/>
 
 #### Q: Why I cannot download TVirl from Play Store for my *Android TV Box*?
@@ -119,23 +119,23 @@ are "tv boxes" with mobile version of Android.
 #### Q: Can I use TVirl with Amazon Fire TV?
 
 Same as with "Android boxes". Android TV is required.
-But there are workarounds.
+But there are workarounds for older Fire sticks. New ones have issues.
 
-#### Q: Why TVirl can not work with other Android devices?
+#### Q: Why TVirl can't work with other Android devices?
 
 Android TV provides additional applications and services which are missing from
 other Android variants:
 
-- Tv Input Framework
+- Tv Input Framework;
 - TV App (like [Live Channels](https://play.google.com/store/apps/details?id=com.google.android.tv)
-  from Google)
+  from Google).
 
 #### Q: Any chances to get it working on my box/Fire TV?
 
 Technically speaking if TV App like "[Live Channels](https://play.google.com/store/apps/details?id=com.google.android.tv)"
-and related "live tv" services are installed on device - TVirl will work.
+and related "live tv" services are installed on device – TVirl will work.
 
-You can search if there're any custom firmware for your device.
+You can search if there is any custom firmware for your device.
 
 Another option is **TVStock** from [https://opengapps.org/](https://opengapps.org/)
 
@@ -158,17 +158,16 @@ install it first ([TVirl's requirements](#tvirls-requirements)).
 
 ### Interface
 
-#### Q: Why It looks different from your screenshots on my TV?
+#### Q: Why does it look different on screenshots compared to my TV?
 
 Different OEMs provide different TV apps on their devices. For example *NVidia Shield*
-and *Xiaomi MiBox* use standard TV app from google: [Live Channels](https://play.google.com/store/apps/details?id=com.google.android.tv).
-But Sony and Philips use their own implementation of TV App with own interface.
+and *Xiaomi MiBox* use standard TV app from Google: ([Live Channels](https://play.google.com/store/apps/details?id=com.google.android.tv)), while Sony and Philips provide their own implementation of TV App with their own interface.
 
 #### Q: Please change 'element X' (EPG, Channel info top bar, ...) in the interface
 
 It's not possible.
 
-TVirl works inside system TV App and whole interface is provided by this app.
+TVirl works inside system TV App and the whole interface is provided by this app.
 On top of that different systems have different UI:
 
 - Sony:<br>
@@ -178,9 +177,9 @@ On top of that different systems have different UI:
 
 ### Subscriptions
 
-#### Q: What's difference between 'Plus' and 'Supporter'?
+#### Q: What's the difference between 'Plus' and 'Supporter'?
 
-"*Plus*" is fully functional subscription which unlocks all additional features
+"*Plus*" is a fully functional subscription which unlocks all additional features
 available in TVirl.
 
 "*Supporter*" is purely a voluntary contribution if you have enjoyed my work and
@@ -214,40 +213,43 @@ No, TVirl is not open sourced.
 
 TVirl is already translated to:
 
-- English
-- Russian
-- Ukrainian
-- Swedish
-- French
-- Spanish
-- Portuguese
-- Polish
-- Turkish
-- Chinese
-- Vietnamese
-- Arabic
-- and partially for some other languages (Bulgarian, Dutch, ...)
+- English;
+- Russian;
+- Arabic;
+- Chinese Simplified;
+- Dutch;
+- French;
+- Italian;
+- Polish;
+- Portuguese;
+- Slovenian;
+- Spanish;
+- Swedish;
+- Turkish;
+- Ukrainian;
+- Vietnamese;
+- and partially for some other languages (Bulgarian, German, Latvian, Lithuanian).
 
 [Localization project](https://tvirl.app/translate) is public and anyone can
 contribute to it (registration is required).
 
 ### Playlists and M3U tags
 
-#### Q: What playlists are supported?
+#### Q: Which playlists are supported?
 
 TVirl supports playlists in [M3U format](https://en.wikipedia.org/wiki/M3U).
 Please check [M3U-dedicated wiki](https://github.com/stari4ek/tvirl/wiki/M3U)
 about tags and attributes supported by TVirl.
 
-#### Q: Why channels titles have abra-cadabra?
+#### Q: Why do channel titles have abra-cadabra?
 
 Most probably your playlist uses non-UTF8 encoding.
-How to fix:
+How to fix?
 
 - Select proper encoding from playlist settings during playlist installation:<br>
 ![Select encoding for M3U playlist](img/playlist_encoding.png)
-- Convert playlist file to use UTF-8.
-  Edit playlist using editor like [Notepad++](https://notepad-plus-plus.org/) or
+- (OR) Convert your playlist file to use UTF-8.
+  Edit the playlist using editor like [Notepad++](https://notepad-plus-plus.org/) or
   [Sublime Text](https://www.sublimetext.com/), save your playlist with UTF-8 encoding
   and install playlist once again.<br>
 ![Save as UTF8 in Sublime Text](img/sublime_save_as.png)
@@ -260,14 +262,16 @@ Yes. It's available with [Plus Subscription](#subscriptions)
 
 #### Q: Does TVirl support channels grouping?
 
-Since TVirl [integrates to system TV App](#general) it has all limitations system
-([TV Input Framework](https://source.android.com/devices/tv)) applies:
+Since TVirl [is integrated to system TV App](#general) it has all limitations system
+([and TV Input Framework](https://source.android.com/devices/tv)) applies:
 
-- Grouping works per-program. So if there are no programs in EPG - grouping
+- Grouping works per-program. So if there are no programs in EPG – grouping
   won't work.
 - Android TV provides only **GENRES** grouping
 - Android TV allows **GENRES** only from [it's canonical list of genres](https://developer.android.com/reference/android/media/tv/TvContract.Programs.Genres#summary)
   (upper-cased!)
+- Only some TV Apps support grouping. *Live Channels* does it, but *Sony’s TV App* does not.
+Please note, that all "recorded" catch-up programs are not locally stored, but available from IPTV service during limited timed (usually 1, 3 or 7 days).
 
 Supported M3U tags:
 
@@ -316,7 +320,7 @@ And play it later.<br>
 ![DVR in Live Channels](img/live_channels_dvr.png)
 Please note, that all "recorded" catch-up programs will be available while they are
 available via catch-up service (usually 1, 3 or 7 days).
-- Programs **archive**. All available archive programs for a currently playing channel
+- Program;s **archive**. All available archive programs for a currently playing channel
 can be automatically added to DVR.
 Please check *Settings > Catch-up > "Automatically add to DVR"* preferences.
 
@@ -336,18 +340,16 @@ TVirl supports:
 
 #### Q: Does TVirl support HOME screen integration?
 
-TVirl adds recently watched channels to HOME screen:
-![Recent channels on HOME screen](img/g/nvidia_home.gif)
+TVirl adds recently watched channels to HOME screen. TVirl supports own HOME screen integration starting version 0.5.3.0.<br>
+![HOME integration on NVidia Shield](img/g/nvidia_home.gif)
 
 On Android TV with version prior 8.0 all recomendations go to single row.
 
-Requirements:
-
-- TVirl version **0.5.3.0** or higher
-
 #### Q: Does TVirl support parental control or content rating?
 
-<!-- TODO: -->
+TVirl supports PIN code for channels. You can add it to any channel. 
+Please choose *Settings TV* > *Parents Control*.
+
 ...
 
 #### Q: What is Tunneled playback?
@@ -359,7 +361,7 @@ it.
 
 Devices which support tunneled playback (have proper system decoders) are:
 
-- Sony TV
+- Sony TV.
 
 TVirl supports it starting with [0.4.2.0](https://tvirl.app/changelog/en/0.4.2.0/)
 and it can be enabled in settings: *Settings > Playback > Expert > Decoders >
@@ -370,12 +372,12 @@ and it can be enabled in settings: *Settings > Playback > Expert > Decoders >
 #### Q: Channel 'X' I have in my playlist is missing
 
 Android TV automatically disables newly added channels except initial playlist installation.
-You have to enable them by your own from TV app (Live Channels) or system settings
+You have to enable them on your own from a TV app (Live Channels) or system settings
 (Sony)
 
 <!-- TODO: animated gifs -->
 
-#### Q: Why my channels aren't grouped to categories?
+#### Q: Why aren't my channels aren't grouped into categories?
 
 TVirl supports grouping in the way Android TV allows it to, but it's different from
 grouping implemented in standalone apps. [Read about Genres grouping.](#does-tvirl-support-channels-grouping)
