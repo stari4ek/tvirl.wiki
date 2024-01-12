@@ -420,23 +420,40 @@ TVirl supports next placeholders inside `catchup-source`:
 
 ### DRM
 
-TVirl supports playback of DRM-protected (*Widevine*, *PlayReady*) streams.
+TVirl supports playback of DRM-protected (*Widevine*, *PlayReady*, *ClearKey*) streams.
 TVirl adopted syntax from [KODI InputStream.Adaptive](https://github.com/peak3d/inputstream.adaptive):
 
-- `inputstream.adaptive.license_type` = `com.widevine.alpha`|`com.microsoft.playready`
-- `inputstream.adaptive.license_key` = url to retrieve license (custom headers are
-  supported)
+- `inputstream.adaptive.license_type` = `com.widevine.alpha`|`com.microsoft.playready`|`org.w3.clearkey`|`clearkey`
+- `inputstream.adaptive.license_key` =
+  - url to retrieve license (custom headers are supported)
+  - `kid:key` for ClearKey. hex (_32_ base16 chars) or base64url (_22_ base64 chars).
+  - json - full ClearKey license response (e.g. `{"keys":[{"kty":"oct","k":"base64key1","kid":"base64key2"}],"type":"temporary"}`) 
 
 ```text
 #EXTINF:-1,Ch1
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=http://example.com/01.mpd
-http://example.com/01.mpd"
+https://example.com/01.mpd
 
 #EXTINF:-1,Ch2
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=http://example.com/license|User-Agent=Mozilla/5.0 (Windows NT 10.0; WOW64)
-http://example.com/02.mpd"
+https://example.com/02.mpd
+
+#EXTINF:-1, Ch3
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=nrQFDeRLSAKTLifXUIPiZg:FmY0xnWCPCNaSpRG-tUuTQ
+https://media.axprod.net/TestVectors/v7-MultiDRM-SingleKey/Manifest_1080p_ClearKey.mpd
+
+#EXTINF:-1, Ch4
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=00112233445566778899aabbccddeeff:00112233445566778899aabbccddeeff
+https://example.com/03.mpd
+
+#EXTINF:-1, Ch5
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"base64key1","kid":"base64key2"}],"type":"temporary"}
+https://example.com/04.mpd
 ```
 
 ---

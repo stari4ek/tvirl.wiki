@@ -48,7 +48,7 @@
 *TVirl* is "TV Input Service" app for Android TV, which integrates **IPTV**
 playlists to Android TV system's TV App.
 
-TVirl is not standalone application and it works inside system's TV App like
+TVirl is not standalone application, and it works inside system's TV App like
 [Live Channels](https://play.google.com/store/apps/details?id=com.google.android.tv)
 from Google.
 
@@ -195,11 +195,11 @@ want to support TVirl's further development. As my *"Thank You"* you will get
 "*Plus*" started with Automatic update of playlist/EPG, but there are other
 features planned for subscribers.
 
-Features          | Plus  | Supporter
------------------ | ----- | -----------
-Auto-update       | +     | +
-... other to come | +     | +
-Early preview     |       | +
+| Features          | Plus | Supporter |
+|-------------------|------|-----------|
+| Auto-update       | +    | +         |
+| ... other to come | +    | +         |
+| Early preview     |      | +         |
 
 ### TVirl development
 
@@ -281,14 +281,14 @@ Supported M3U tags:
 
 ```text
 #EXTINF:-1 group-title="MOVIES", Best Movies
-http://example.com/best.m3u8
+https://example.com/best.m3u8
 
 #EXTINF:-1 groups="MOVIES|COMEDY", Best Movies 2
-http://example.com/best2.m3u8
+https://example.com/best2.m3u8
 
 #EXTINF:-1, Best Music
 #EXTGRP:MUSIC
-http://example.com/best3.m3u8
+https://example.com/best3.m3u8
 ```
 
 This is how *genres* grouping works in *Live Channels*:<br>
@@ -340,6 +340,14 @@ TVirl supports:
 - **JTV** (ndx+pdt files packed to zip)
 - **Logo archive** with images in *png*, *jpg* formats inside it.
 
+### Media Playback
+
+#### Q: Does TVirl support DRM playback?
+
+Yes, TVirl supports playback of DRM-protected (*Widevine*, *PlayReady*, *ClearKey*) streams.
+Please check supported syntax in 
+[M3U-dedicated wiki](https://github.com/stari4ek/tvirl/wiki/M3U#drm)
+
 ### Android TV features support
 
 #### Q: Does TVirl support HOME screen integration?
@@ -384,4 +392,4 @@ You have to enable them on your own from a TV app (Live Channels) or system sett
 #### Q: Why aren't my channels aren't grouped into categories?
 
 TVirl supports grouping in the way Android TV allows it to, but it's different from
-grouping implemented in standalone apps. [Read about Genres grouping.](#does-tvirl-support-channels-grouping)
+grouping implemented in standalone apps. [Read about Genres grouping.](#q-does-tvirl-support-channels-grouping)
