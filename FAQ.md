@@ -119,8 +119,8 @@ are "tv boxes" with mobile version of Android.
 
 #### Q: Can I use TVirl with Amazon Fire TV?
 
-Same as with "Android boxes". Android TV is required.
-But there are workarounds for older Fire sticks. New ones have issues.
+Please check [how to bypass Amazon restrictions and get TVirl working with Fire OS
+Live TV app](https://github.com/aarubui/firetvapkmod/wiki/TVirl-on-Fire-TV-Stick). 
 
 #### Q: Why TVirl can't work with other Android devices?
 
